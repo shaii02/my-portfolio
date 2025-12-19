@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Gween Mercader | Portfolio</title>
+    <title>Shaira Mae Tandoc | Portfolio</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -12,16 +12,16 @@
                 extend: {
                     colors: {
                         primary: {
-                            50: '#fdf2f8',
-                            100: '#fce7f3',
-                            200: '#fbcfe8',
-                            300: '#f9a8d4',
-                            400: '#f472b6',
-                            500: '#ec4899',
-                            600: '#db2777',
-                            700: '#be185d',
-                            800: '#9d174d',
-                            900: '#831843',
+                            50: '#faf5ff',
+                            100: '#f3e8ff',
+                            200: '#e9d5ff',
+                            300: '#d8b4fe',
+                            400: '#c084fc',
+                            500: '#a855f7',
+                            600: '#9333ea',
+                            700: '#7c3aed',
+                            800: '#6b21a8',
+                            900: '#581c87',
                         }
                     }
                 }
@@ -39,24 +39,24 @@
         }
 
         .gradient-text {
-            background: linear-gradient(135deg, #ec4899 0%, #db2777 100%);
+            background: linear-gradient(135deg, #a855f7 0%, #9333ea 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-clip: text;
         }
 
-        .pink-text {
+        .purple-text {
             font-family: 'Inter', sans-serif;
-            color: #ec4899;
+            color: #a855f7;
         }
 
-        .pink-bg {
-            background: linear-gradient(180deg, #fdf2f8 0%, #fce7f3 100%);
+        .purple-bg {
+            background: linear-gradient(180deg, #faf5ff 0%, #f3e8ff 100%);
         }
 
-        .pink-border {
-            border: 1px solid #ec4899;
-            box-shadow: 0 0 10px rgba(236, 72, 153, 0.3);
+        .purple-border {
+            border: 1px solid #a855f7;
+            box-shadow: 0 0 10px rgba(168, 85, 247, 0.3);
         }
 
         .card-hover {
@@ -77,41 +77,41 @@
         }
 
         ::-webkit-scrollbar-thumb {
-            background: #ec4899;
+            background: #a855f7;
             border-radius: 10px;
         }
     </style>
 </head>
 
-<body class="bg-pink-50 text-gray-800 antialiased" x-data="{ section: 'home', mobileMenuOpen: false }">
+<body class="bg-purple-50 text-gray-800 antialiased" x-data="{ section: 'home', mobileMenuOpen: false }">
 
     <!-- Navigation -->
-    <nav class="fixed w-full bg-white border-b border-pink-300 text-pink-600 shadow-lg z-50">
+    <nav class="fixed w-full bg-white border-b border-purple-300 text-purple-600 shadow-lg z-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-16">
                 <div class="flex-shrink-0">
-                    <h1 class="text-xl font-bold text-pink-600">Gween Mercader</h1>
+                    <h1 class="text-xl font-bold text-purple-600">Shaira Mae Tandoc</h1>
                 </div>
 
                 <!-- Desktop Navigation -->
                 <div class="hidden md:flex space-x-8">
                     <button @click="section = 'home'"
-                        :class="section === 'home' ? 'text-pink-600 font-semibold' : 'text-gray-600 hover:text-pink-500'"
+                        :class="section === 'home' ? 'text-purple-600 font-semibold' : 'text-gray-600 hover:text-purple-500'"
                         class="transition-colors">Home</button>
                     <button @click="section = 'about'"
-                        :class="section === 'about' ? 'text-pink-600 font-semibold' : 'text-gray-600 hover:text-pink-500'"
+                        :class="section === 'about' ? 'text-purple-600 font-semibold' : 'text-gray-600 hover:text-purple-500'"
                         class="transition-colors">About</button>
                     <button @click="section = 'education'"
-                        :class="section === 'education' ? 'text-pink-600 font-semibold' : 'text-gray-600 hover:text-pink-500'"
+                        :class="section === 'education' ? 'text-purple-600 font-semibold' : 'text-gray-600 hover:text-purple-500'"
                         class="transition-colors">Education</button>
                     <button @click="section = 'contact'"
-                        :class="section === 'contact' ? 'text-pink-600 font-semibold' : 'text-gray-600 hover:text-pink-500'"
+                        :class="section === 'contact' ? 'text-purple-600 font-semibold' : 'text-gray-600 hover:text-purple-500'"
                         class="transition-colors">Contact</button>
                 </div>
 
                 <div class="hidden md:block">
                     <a href="files/Resume.pdf" target="_blank"
-                        class="bg-pink-500 text-white px-6 py-2 rounded-lg hover:bg-pink-600 transition-colors">Resume</a>
+                        class="bg-purple-500 text-white px-6 py-2 rounded-lg hover:bg-purple-600 transition-colors">Resume</a>
                 </div>
 
                 <!-- Mobile menu button -->
@@ -125,18 +125,18 @@
         </div>
 
         <!-- Mobile Navigation -->
-        <div x-show="mobileMenuOpen" x-transition class="md:hidden bg-white border-t border-pink-300">
+        <div x-show="mobileMenuOpen" x-transition class="md:hidden bg-white border-t border-purple-300">
             <div class="px-4 py-4 space-y-3">
                 <button @click="section = 'home'; mobileMenuOpen = false"
-                    class="block w-full text-left py-2 text-gray-600 hover:text-pink-500">Home</button>
+                    class="block w-full text-left py-2 text-gray-600 hover:text-purple-500">Home</button>
                 <button @click="section = 'about'; mobileMenuOpen = false"
-                    class="block w-full text-left py-2 text-gray-600 hover:text-pink-500">About</button>
+                    class="block w-full text-left py-2 text-gray-600 hover:text-purple-500">About</button>
                 <button @click="section = 'education'; mobileMenuOpen = false"
-                    class="block w-full text-left py-2 text-gray-600 hover:text-pink-500">Education</button>
+                    class="block w-full text-left py-2 text-gray-600 hover:text-purple-500">Education</button>
                 <button @click="section = 'contact'; mobileMenuOpen = false"
-                    class="block w-full text-left py-2 text-gray-600 hover:text-pink-500">Contact</button>
+                    class="block w-full text-left py-2 text-gray-600 hover:text-purple-500">Contact</button>
                 <a href="files/Resume.pdf" target="_blank"
-                    class="block bg-pink-500 text-white px-6 py-2 rounded-lg text-center font-medium hover:bg-pink-600 transition-colors">Resume</a>
+                    class="block bg-purple-500 text-white px-6 py-2 rounded-lg text-center font-medium hover:bg-purple-600 transition-colors">Resume</a>
             </div>
         </div>
     </nav>
@@ -145,37 +145,37 @@
     <main class="pt-16">
 
         <!-- Home Section -->
-        <section x-show="section === 'home'" x-transition class="h-screen flex pink-bg">
+        <section x-show="section === 'home'" x-transition class="h-screen flex purple-bg">
             <div class="w-full md:w-1/2 flex items-center px-4 sm:px-6 lg:px-16">
                 <div class="max-w-2xl">
-                    <p class="text-xl md:text-2xl text-pink-500 font-semibold mb-4">Hello, I'm</p>
-                    <h1 class="text-5xl md:text-6xl font-bold text-gray-800 mb-4">Gween Mercader</h1>
+                    <p class="text-xl md:text-2xl text-purple-500 font-semibold mb-4">Hello, I'm</p>
+                    <h1 class="text-5xl md:text-6xl font-bold text-gray-800 mb-4">Shaira Mae Tandoc</h1>
                     <p class="text-2xl text-gray-600 mb-6">Student</p>
                     <p class="text-lg text-gray-700 mb-8 leading-relaxed">
                         An enthusiastic IT student with a passion for technology, web development, and understanding how systems work behind the scenes.
                     </p>
                     <div class="flex flex-wrap gap-4">
                         <button @click="section = 'about'"
-                            class="bg-pink-500 text-white px-8 py-3 rounded-lg hover:bg-pink-600 transition-colors">About
+                            class="bg-purple-500 text-white px-8 py-3 rounded-lg hover:bg-purple-600 transition-colors">About
                             Me</button>
                         <button @click="section = 'contact'"
-                            class="border border-pink-300 text-gray-700 px-8 py-3 rounded-lg hover:border-pink-500 hover:text-pink-600 transition-colors">Contact
+                            class="border border-purple-300 text-gray-700 px-8 py-3 rounded-lg hover:border-purple-500 hover:text-purple-600 transition-colors">Contact
                             Me</button>
                     </div>
                 </div>
             </div>
             <div class="hidden md:block md:w-1/2 h-full relative overflow-hidden">
-                <img src="images/photo.png" alt="Gween Mercader" class="absolute inset-0 w-full h-full object-cover">
+                <img src="images/photo.png" alt="Shaira Mae Tandoc" class="absolute inset-0 w-full h-full object-cover">
             </div>
         </section>
 
         <!-- About Section -->
-        <section x-show="section === 'about'" x-transition class="min-h-screen flex items-center pink-bg py-12">
+        <section x-show="section === 'about'" x-transition class="min-h-screen flex items-center purple-bg py-12">
             <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
                 <h2 class="text-4xl font-bold text-gray-800 mb-8">About Me</h2>
                 <div class="space-y-6 text-lg text-gray-700 leading-relaxed">
                     <p>
-                        I'm a curious student driven by a strong interest in <span class="font-semibold text-pink-500">technology, creating web solutions, and exploring how systems operate under the hood</span>.
+                        I'm a curious student driven by a strong interest in <span class="font-semibold text-purple-500">technology, creating web solutions, and exploring how systems operate under the hood</span>.
                     </p>
                     <p>
                         I'm currently exploring different areas of IT—such as web development, tech support, and system management—as I continue to build my skills through coursework and self-study.
@@ -236,7 +236,7 @@
                 </p>
 
                 <div class="grid md:grid-cols-2 gap-6">
-                    <a href="tel:+639123456789"
+                    <a href="tel:+639694991397"
                         class="bg-gray-100 rounded-xl shadow-sm border border-gray-300 p-8 hover:border-primary-500 transition-colors">
                         <div class="flex items-center space-x-4">
                             <div class="bg-primary-50 text-primary-500 p-4 rounded-lg">
@@ -248,12 +248,12 @@
                             </div>
                             <div>
                                 <h3 class="font-semibold text-gray-900">Mobile</h3>
-                                <p class="text-gray-600">+639123456789</p>
+                                <p class="text-gray-600">09694991397</p>
                             </div>
                         </div>
                     </a>
 
-                    <a href="mailto:gween.mercader@email.com"
+                    <a href="mailto:tandocs.719.stud@cdd.edu.ph"
                         class="bg-gray-100 rounded-xl shadow-sm border border-gray-300 p-8 hover:border-primary-500 transition-colors">
                         <div class="flex items-center space-x-4">
                             <div class="bg-primary-50 text-primary-500 p-4 rounded-lg">
@@ -265,12 +265,12 @@
                             </div>
                             <div>
                                 <h3 class="font-semibold text-gray-900">Email</h3>
-                                <p class="text-gray-600 text-sm">gween.mercader@email.com</p>
+                                <p class="text-gray-600 text-sm">tandocs.719.stud@cdd.edu.ph</p>
                             </div>
                         </div>
                     </a>
 
-                    <a href="https://github.com/gweenmercader" target="_blank"
+                    <a href="https://github.com/shaii02" target="_blank"
                         class="bg-gray-100 rounded-xl shadow-sm border border-gray-300 p-8 hover:border-primary-500 transition-colors">
                         <div class="flex items-center space-x-4">
                             <div class="bg-primary-50 text-primary-500 p-4 rounded-lg">
@@ -281,7 +281,7 @@
                             </div>
                             <div>
                                 <h3 class="font-semibold text-gray-900">GitHub</h3>
-                                <p class="text-gray-600">gweenmercader</p>
+                                <p class="text-gray-600">shaii02</p>
                             </div>
                         </div>
                     </a>
